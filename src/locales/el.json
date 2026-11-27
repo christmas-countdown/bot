@@ -118,12 +118,12 @@
 								},
 								"radio": {
 												"join": {
-																"description": "Join {channel} to listen to Christmas music.",
-																"title": "Listen to the Christmas Radio"
+																"description": "Γίνετε μέλος του {channel} για να ακούσετε χριστουγεννιάτικη μουσική.",
+																"title": "Ακρόαση χριστουγεννιάτικου ραδιοφώνου"
 												},
 												"setup": {
-																"description": "Create the Widget-radio voice channel with {setup}.",
-																"title": "Set up the radio"
+																"description": "Δημιουργήστε το κανάλι φωνής ραδιοφώνου με το {setup}.",
+																"title": "Ρύθμιση ραδιοφώνου"
 												}
 								},
 								"seconds": {
