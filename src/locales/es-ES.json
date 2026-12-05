@@ -118,12 +118,12 @@
 								},
 								"radio": {
 												"join": {
-																"description": "Join {channel} to listen to Christmas music.",
-																"title": "Listen to the Christmas Radio"
+																"description": "Unir {channel} a escucha para música Navideña.",
+																"title": "Escucha a la Radio Navidad"
 												},
 												"setup": {
-																"description": "Create the Widget-radio voice channel with {setup}.",
-																"title": "Set up the radio"
+																"description": "Crea un canal de voz de Widget-radio con {setup}.",
+																"title": "Instala la radio"
 												}
 								},
 								"seconds": {
@@ -221,7 +221,7 @@
 																"title": "❌ No se puede crear el webhook"
 												},
 												"webhook_created": {
-																"description": "**Se ha habilitado la cuenta atrás**; se mandará un mensaje a {channel} cada mañana entre las 5AM y 6AM.\n\nPara deshabilitarlo, usa {toggle}.",
+																"description": "**Se ha habilitado la cuenta atrás**; se mandará un mensaje a {channel} cada mañana entre las 5AM y 6AM.\n\nPara inhabilitarlo, usa {toggle}.",
 																"title": "✅ Webhook de cuenta atrás creado"
 												},
 												"webhook_permissions_error": {
