@@ -118,12 +118,12 @@
 								},
 								"radio": {
 												"join": {
-																"description": "Join {channel} to listen to Christmas music.",
-																"title": "Listen to the Christmas Radio"
+																"description": "Під'єднайтесь до {channel} щоб слухати Різдвяну музику.",
+																"title": "Прослуховувати Різдвяне Радіо"
 												},
 												"setup": {
-																"description": "Create the Widget-radio voice channel with {setup}.",
-																"title": "Set up the radio"
+																"description": "Створіть Віджет-радіо канал голосу за допомогою {setup}.",
+																"title": "Налаштуйте радіо"
 												}
 								},
 								"seconds": {
