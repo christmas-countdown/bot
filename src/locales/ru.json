@@ -5,25 +5,25 @@
 												"identifier": "Идентификатор",
 												"title": "Ошибка"
 								},
-								"footer": "Осталось до Рождества от eartharoid",
+								"footer": "Christmas Countdown от eartharoid",
 								"guild_only": {
-												"description": "Эту команду можно использовать только в канале сервера. [Добавьте бота на свой сервер.]({invite})",
+												"description": "Эту команду можно использовать только в канале сервера. [Добавить бота на свой сервер.]({invite})",
 												"title": "Ошибка"
 								},
 								"member_missing_permissions": {
 												"description": "Для использования этой команды требуются следующие разрешения:\n{permissions}",
 												"title": "Ошибка"
 								},
-								"migrate": "Бот «Осталось до Рождества» теперь использует слеш-команды!\n**Пожалуйста, добавьте бота заново здесь: https://christmascountdown.live/invite.**",
+								"migrate": "Бот Christmas Countdown теперь пользуется слеш-командами!\n**Пожалуйста, перепригласите бота заново отсюда: https://christmascountdown.live/invite.**",
 								"missing_permissions": {
-												"description": "Бот «Осталось до Рождества» требует следующие разрешения:\n{permissions}",
+												"description": "Бот Christmas Countdown требует следующие разрешения:\n{permissions}",
 												"title": "Ошибка"
 								}
 				},
 				"commands": {
 								"days": {
 												"days": [
-																"осталось **{days} день**",
+																"остался **{days} день**",
 																"осталось **{days} дней**"
 												],
 												"description": "До Рождества осталось {days} дней или {sleeps}[(?)]({url} «В чем разница между днями и ночами?»)!",
@@ -57,7 +57,7 @@
 												]
 								},
 								"info": {
-												"description": "Бот «Осталось до Рождества» для Discord от [eartharoid]({eartharoid}) работает с ноября 2018 года. [Узнать больше.]({about})",
+												"description": "Бот Christmas Countdown для Discord от [eartharoid]({eartharoid}) работает с ноября 2018 года. [Узнать больше.]({about})",
 												"fields": {
 																"commands": "Использованные команды",
 																"counting_in": {
@@ -68,17 +68,17 @@
 																				]
 																},
 																"more": {
-																				"title": "Подробнее статистики",
+																				"title": "Больше статистики",
 																				"value": "[Кликните здесь]({url})"
 																},
-																"secret_santa_events": "Ивенты Secret Santa",
+																"secret_santa_events": "События Secret Santa",
 																"secret_santa_users": "Участники Secret Santa",
 																"servers": "Сервера"
 												},
 												"title": "Информация"
 								},
 								"invite": {
-												"description": "[Нажмите здесь]({url}), чтобы добавить бота «Осталось до Рождества» на ваш сервер.",
+												"description": "[Нажмите здесь]({url}), чтобы добавить бота Christmas Countdown на ваш сервер.",
 												"title": "Пригласить"
 								},
 								"joke": {
@@ -118,12 +118,12 @@
 								},
 								"radio": {
 												"join": {
-																"description": "Join {channel} to listen to Christmas music.",
-																"title": "Listen to the Christmas Radio"
+																"description": "Присоединяйтесь к {channel} для прослушивания рождественских песен.",
+																"title": "Слушать Christmas Radio"
 												},
 												"setup": {
-																"description": "Create the Widget-radio voice channel with {setup}.",
-																"title": "Set up the radio"
+																"description": "Создать голосовой канал виджет-радио с {setup}.",
+																"title": "Настроить радио"
 												}
 								},
 								"seconds": {
@@ -157,7 +157,7 @@
 																}
 												},
 												"no_event": {
-																"description": "Ивентов Secret Santa нет. Следуйте [руководству]({url}), чтобы создать один.",
+																"description": "Событий Secret Santa нет. Следуйте [руководству]({url}), чтобы создать один.",
 																"title": "❌ Ошибка"
 												},
 												"not_enough_users": {
@@ -166,12 +166,12 @@
 												},
 												"show": {
 																"none": {
-																				"description": "Вы не участвуете в ивенте Secret Santa.",
+																				"description": "Вы не участвуете в событии Secret Santa.",
 																				"title": "❌ Не назначен"
 																},
 																"show": {
 																				"description": "**Вы Санта для {member}.** Подарите подарок, следуя правилам ивента от организатора.",
-																				"title": "Таинственный Дед Мороз"
+																				"title": "Secret Santa"
 																}
 												}
 								},
@@ -181,7 +181,7 @@
 												},
 												"set": {
 																"cannot_enable": {
-																				"description": "Создайте вебхук отсчёта с помощью `/setup`.",
+																				"description": "Создайте веб-обработчик отсчёта с помощью `/setup`.",
 																				"title": "❌ Не удалось включить отсчёт"
 																},
 																"invalid_locale": {
@@ -214,11 +214,11 @@
 												},
 												"missing_permission:view": {
 																"description": "Убедитесь, что у бота есть права на просмотр канала.",
-																"title": "❌ Не удалось создать вебхук"
+																"title": "❌ Не удалось создать веб-обработчик"
 												},
 												"missing_permission:webhook": {
-																"description": "У бота нет прав на управление вебхуками.",
-																"title": "❌ Не удалось создать вебхук"
+																"description": "У бота нет прав на управление веб-обработчиками.",
+																"title": "❌ Не удалось создать веб-обработчик"
 												},
 												"webhook_created": {
 																"description": "**отсчёт включен**; сообщение будет отправляться в {channel} каждое утро с 5:00 до 6:00.\n\nЧтобы отключить, используйте {toggle}.",
