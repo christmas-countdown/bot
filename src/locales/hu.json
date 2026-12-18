@@ -1,351 +1,351 @@
 {
 				"bot": {
 								"command_execution_error": {
-												"description": "An unexpected error occurred. Please ask for help in [the support server]({url}).",
-												"identifier": "Identifier",
-												"title": "Error"
+												"description": "Váratlan hiba történt. Kérj segítséget a [támogatási szerveren]({url}).",
+												"identifier": "Azonosító",
+												"title": "Hiba"
 								},
-								"footer": "Christmas Countdown by eartharoid",
+								"footer": "Christmas Countdown az eartharoid-tól",
 								"guild_only": {
-												"description": "This command can only be used within a server channel. [Add the bot to your server.]({invite})",
-												"title": "Error"
+												"description": "Ez a parancs csak szervercsatornákon belül használható. [Add hozzá a botot a szerveredhez.]({invite})",
+												"title": "Hiba"
 								},
 								"member_missing_permissions": {
-												"description": "You need the following permissions to use this command:\n{permissions}",
-												"title": "Error"
+												"description": "Ennek a parancsnak használatához ezek az engedélyek szükségesek:\n{permissions}",
+												"title": "Hiba"
 								},
-								"migrate": "The Christmas Countdown bot now uses slash commands!\n**Please re-add the bot here: https://christmascountdown.live/invite.**",
+								"migrate": "A Christmas Countdown bot mostantól perjeles parancsokat használ!\n**Kérjük, add hozzá újra a botot itt: https://christmascountdown.live/invite**",
 								"missing_permissions": {
-												"description": "The Christmas Countdown bot requires the following permissions:\n{permissions}",
-												"title": "Error"
+												"description": "A Christmas Countdown bot a következő engedélyeket kéri:\n{permissions}",
+												"title": "Hiba"
 								}
 				},
 				"commands": {
 								"days": {
 												"days": [
-																"is **{days} day**",
-																"are **{days} days**"
+																"**{days} nap** múlva",
+																"**{days} nap** múlva"
 												],
-												"description": "There {days} or {sleeps}[(?)]({url} \"What's the difference between days and sleeps?\") left until Christmas!",
+												"description": "Már csak {days} vagy {sleeps}[(?)]({url} \"Mi a különbség a napok és az alvások között?\") van hátra karácsonyig!",
 												"sleeps": [
-																"**{sleeps} sleep**",
-																"**{sleeps} sleeps**"
+																"**{sleeps} alvás**",
+																"**{sleeps} alvás**"
 												],
 												"title": [
-																"{days} day left",
-																"{days} days left"
+																"{days} nap van hátra",
+																"{days} nap van hátra"
 												]
 								},
 								"donate": {
-												"description": "**Donate at {url}**",
-												"title": "Donate"
+												"description": "**Támogass itt: {url}**",
+												"title": "Támogatás"
 								},
 								"help": {
 												"list": {
-																"description": "Click on its name to get more information about a specific command. [Join the support server]({discord}) if you need help.\n**[Click here to enable the countdown.]({enable})**",
-																"title": "Commands"
+																"description": "Kattints egy parancs nevére a részletesebb információkért. [Csatlakozz a támogatási szerverhez]({discord}), ha segítségre van szükséged.\n**[Kattints ide a visszaszámláló bekapcsolásához.]({enable})**",
+																"title": "Parancsok"
 												}
 								},
 								"hours": {
 												"description": [
-																"There is **{hours}** hour left until Christmas!",
-																"There are **{hours}** hours left until Christmas!"
+																"**{hours}** óra van hátra Karácsonyig!",
+																"**{hours}** óra van hátra Karácsonyig!"
 												],
 												"title": [
-																"{hours} hour left",
-																"{hours} hours left"
+																"{hours} óra van hátra",
+																"{hours} van hátra"
 												]
 								},
 								"info": {
-												"description": "The Christmas Countdown bot for Discord by [eartharoid]({eartharoid}) has been running since November 2018. [Learn more.]({about})",
+												"description": "A Christmas Countdown bot Discordra 2018 Novembere óta fut [eartharoid]({eartharoid}) által. [Tudj meg többet..]({about})",
 												"fields": {
-																"commands": "Commands used",
+																"commands": "Parancsok használva",
 																"counting_in": {
-																				"title": "Counting down in",
+																				"title": "Visszaszámlálás ennyi idő múlva",
 																				"value": [
-																								"{servers} server",
-																								"{servers} servers"
+																								"{servers} szerver",
+																								"{servers} szervers"
 																				]
 																},
 																"more": {
-																				"title": "More stats",
-																				"value": "[Click here]({url})"
+																				"title": "További statisztikák",
+																				"value": "[Kattints ide]({url})"
 																},
-																"secret_santa_events": "Secret Santa events",
-																"secret_santa_users": "Secret Santa participants",
-																"servers": "Servers"
+																"secret_santa_events": "Titkos Mikulás események",
+																"secret_santa_users": "Titkos Mikulás résztvevők",
+																"servers": "Szerverek"
 												},
-												"title": "Information"
+												"title": "Információ"
 								},
 								"invite": {
-												"description": "[Click here]({url}) to add the Christmas Countdown bot to your own server.",
-												"title": "Invite"
+												"description": "[Kattints ide]({url}) hogy hozzáadd a Christmas Countdown botot a szerveredhez.",
+												"title": "Meghívás"
 								},
 								"joke": {
-												"answer": "Answer",
-												"button": "Get another joke",
-												"question": "Question"
+												"answer": "Válasz",
+												"button": "Kapj egy másik viccet",
+												"question": "Kérdés"
 								},
 								"minutes": {
 												"description": [
-																"There is **{minutes}** minute left until Christmas!",
-																"There are **{minutes}** minutes left until Christmas!"
+																"**{minutes}** perc van hátra Karácsonyig!",
+																"**{minutes}** perc van hátra Karácsonyig!"
 												],
 												"title": [
-																"{minutes} minute left",
-																"{minutes} minutes left"
+																"{minutes} perc van hátra",
+																"{minutes} perc van hátra"
 												]
 								},
 								"months": {
 												"description": [
-																"There is **{months}** month left until Christmas!",
-																"There are **{months}** months left until Christmas!"
+																"**{months}** hónap van hátra Karácsonyig!",
+																"**{months}** hónap van hátra Karácsonyig!"
 												],
 												"title": [
-																"{months} month left",
-																"{months} months left"
+																"**{months}** hónap van",
+																"**{months}** hónap van"
 												]
 								},
 								"ping": {
-												"calculating": "Calculating…",
+												"calculating": "Kiszámítás…",
 												"fields": {
-																"average_ping": "Avg. ping",
-																"latency": "Overall latency",
-																"shard_number": "Shard number",
-																"shard_ping": "Shard ping"
+																"average_ping": "Átlagos ping",
+																"latency": "Teljes késleltetés",
+																"shard_number": "Shard száma",
+																"shard_ping": "Szilánk ping"
 												},
 												"title": "🏓 Pong!"
 								},
 								"radio": {
 												"join": {
-																"description": "Join {channel} to listen to Christmas music.",
-																"title": "Listen to the Christmas Radio"
+																"description": "Csatlakozz ehhez a csatornához: {channel} hogy Karácsonyi zenét hallgass.",
+																"title": "Hallgasd a Karácsonyi Rádiót"
 												},
 												"setup": {
-																"description": "Create the Widget-radio voice channel with {setup}.",
-																"title": "Set up the radio"
+																"description": "Hozd létre a Widget-radio hangcsatornát a(z) {setup} paranccsal.",
+																"title": "Állítsd be a rádiót"
 												}
 								},
 								"seconds": {
 												"description": [
-																"There is **{seconds}** second left until Christmas!",
-																"There are **{seconds}** seconds left until Christmas!"
+																"**{seconds}** van hátra Karácsonyig!",
+																"**{seconds}** van hátra Karácsonyig!"
 												],
 												"title": [
-																"{seconds} second left",
-																"{seconds} seconds left"
+																"**{seconds}** van hátra",
+																"**{seconds}** van hátra"
 												]
 								},
 								"secret_santa": {
 												"blacklist": {
 																"add": {
 																				"added": {
-																								"description": "{member} has been added to the naughty list.",
-																								"title": "✅ Added"
+																								"description": "{member} felkerült a rosszak listájára.",
+																								"title": "✅ Hozzáadva"
 																				}
 																},
-																"list": "The naughty list",
+																"list": "A rosszak listája",
 																"remove": {
 																				"cannot_remove": {
-																								"description": "{member} is not on the naughty list.",
-																								"title": "❌ Can't remove member"
+																								"description": "{member} nincs a rosszak listáján.",
+																								"title": "❌ Nem lehet eltávolítani a tagot"
 																				},
 																				"removed": {
-																								"description": "{member} has been removed from the naughty list.",
-																								"title": "✅ Removed"
+																								"description": "{member} el lett távolítva a rosszak listájáról.",
+																								"title": "✅ Eltávolítva"
 																				}
 																}
 												},
 												"no_event": {
-																"description": "There are no secret santa events. Follow [the guide]({url}) to create one.",
-																"title": "❌ Error"
+																"description": "Nincsenek jelenleg mikulás események. Kövesd [az utasításokat]({url}) hogy létrehozz egyet.",
+																"title": "❌ Hiba"
 												},
 												"not_enough_users": {
-																"description": "Sorry, there weren't enough participants. At least 3 members need to join the event for Secret Santas to be assigned.",
-																"title": "😦 Not enough participants"
+																"description": "Sajnáljuk, nem volt elegendő résztvevő. Legalább 3 tagnak csatlakoznia kell az eseményhez a Titkos Mikulás kisorsolásához.",
+																"title": "😦 Nincs elég résztvevő"
 												},
 												"show": {
 																"none": {
-																				"description": "You have not entered a Secret Santa event.",
-																				"title": "❌ Not assigned"
+																				"description": "Nem csatlakoztál Titkos Mikulás eseményhez.",
+																				"title": "❌ Nincs kisorsolva"
 																},
 																"show": {
-																				"description": "**You are {member}'s Santa.** Give them a gift, following the event guidelines set by the organiser.",
-																				"title": "Secret Santa"
+																				"description": "**Te {member} Mikulása vagy.** Adj neki ajándékot a szervező szabályai szerint.",
+																				"title": "Titkos Mikulás"
 																}
 												}
 								},
 								"server": {
 												"reset": {
-																"title": "✅ Server settings reset"
+																"title": "✅ Szerver beállításainak alaphelyzetbe állítása"
 												},
 												"set": {
 																"cannot_enable": {
-																				"description": "Create the countdown webhook with [`/setup`]({url}).",
-																				"title": "❌ Can't enable countdown"
+																				"description": "Hozd létre a visszaszámláló webhookot a [`/setup`]{url}) paranccsal.",
+																				"title": "❌ Nem lehet engedélyezni a visszaszámlálót"
 																},
 																"invalid_locale": {
-																				"description": "Try again or [ask for help]({url}).",
-																				"title": "❌ Invalid locale"
+																				"description": "Próbáld újra vagy [kérj segítséget]({url}).",
+																				"title": "Érvénytelen nyelvi beállítás"
 																},
 																"invalid_timezone": {
-																				"description": "Try again or [ask for help]({url}).",
-																				"title": "❌ Invalid timezone"
+																				"description": "Próbáld újra vagy [kérj segítséget]({url}).",
+																				"title": "❌ Érvénytelen időzóna"
 																},
-																"title": "✅ Server settings updated"
+																"title": "✅ Szerver beállításai frissítve"
 												},
 												"view": {
-																"description": "Change your settings with `/server set`.",
-																"title": "Server settings"
+																"description": "Változtasd meg a beállításokat a `/server set` parancssal.",
+																"title": "Szerver beállítások"
 												}
 								},
 								"setup": {
 												"channel_created": {
-																"description": "**The widget voice channel has been created.** To disable the widget, delete the channel.",
-																"title": "✅ Countdown widget created"
+																"description": "**A widget hangcsatorna létrejött**. A widget kikapcsolásához töröld a csatornát.",
+																"title": "✅ Visszaszámláló widget létrehozva"
 												},
 												"channel_permissions_error": {
-																"description": "An error occurred whilst creating the channel.\n[Try adding the bot again]({add}).\nIf it still doesn't work, [ask for help]({support}).",
-																"title": "❌ Can't create channel"
+																"description": "Hiba történt a csatorna létrehozása közben.\n[Próbáld meg újra hozzáadni a botot.]({add}).\nHa továbbra sem működik, [kérj segítséget]({support}).",
+																"title": "❌ Nem lehet létrehozni a csatornát"
 												},
 												"missing_permission:channel": {
-																"description": "The bot does not have permission to manage channels.",
-																"title": "❌ Can't create channel"
+																"description": "A botnak nincs engedélye a csatornák kezeléséhez.",
+																"title": "❌ Nem lehet létrehozni a csatornát"
 												},
 												"missing_permission:view": {
-																"description": "Please ensure the bot has permission to view the channel.",
-																"title": "❌ Can't create webhook"
+																"description": "Bizonyosodj meg hogy a botnak van-e engedélye csatornák megtekintésére.",
+																"title": "❌ Nem lehet létrehozni a webhookot"
 												},
 												"missing_permission:webhook": {
-																"description": "The bot does not have permission to manage webhooks.",
-																"title": "❌ Can't create webhook"
+																"description": "A botnak nincs engedélye a webhookok kezeléséhez.",
+																"title": "❌ Nem lehet létrehozni a webhookot"
 												},
 												"webhook_created": {
-																"description": "**The countdown has been enabled**; a message will be sent to {channel} every morning between 5AM and 6AM.\n\nTo disable it, use {toggle}.",
-																"title": "✅ Countdown webhook created"
+																"description": "**A visszaszámlálás engedélyezve lett**; minden reggel 5 és 6 óra között üzenetet küldünk a(z) {channel} csatornába.\n\nA kikapcsolásához használd a(z) {toggle} parancsot.",
+																"title": "✅ Visszaszámláló webhook létrehozva"
 												},
 												"webhook_permissions_error": {
-																"description": "An error occurred whilst creating the webhook.\n[Try adding the bot again]({add}) and make sure it can see the countdown channel.\nIf it still doesn't work, [ask for help]({support}).",
-																"title": "❌ Can't create webhook"
+																"description": "Hiba történt a csatorna létrehozása közben.\n[Próbáld meg újra hozzáadni a botot.]({add}) és bizonyosodj meg arról, hogy látja a visszaszámláló csatornát.\nHa továbbra sem működik, [kérj segítséget]({support}).",
+																"title": "❌ Nem lehet létrehozni a webhookot"
 												}
 								},
 								"sleeps": {
 												"days": [
-																"**{days} day**",
-																"**{days} days**"
+																"**{days} nap**",
+																"**{days} nap**"
 												],
-												"description": "There {sleeps} or {days}[(?)]({url} \"What's the difference between days and sleeps?\") left until Christmas!",
+												"description": "Már csak {sleeps} vagy {days}[(?)]({url}) van hátra karácsonyig!",
 												"sleeps": [
-																"is **{sleeps} sleep**",
-																"are **{sleeps} sleeps**"
+																"**{sleeps} alvás**",
+																"**{sleeps} alvás**"
 												],
 												"title": [
-																"{sleeps} sleep left",
-																"{sleeps} sleeps left"
+																"{sleeps} alvás/éjszakázás van hátra",
+																"{sleeps} alvás van hátra"
 												]
 								},
 								"suggest": {
-												"description": "Thank you for your suggestion.",
-												"title": "✅ Submitted"
+												"description": "Köszönjük a javaslatod.",
+												"title": "✅ Beküldve"
 								},
 								"toggle": {
-												"disabled": "✅ Countdown disabled",
-												"enabled": "✅ Countdown enabled"
+												"disabled": "✅ Visszaszámláló kikapcsolva",
+												"enabled": "✅ Visszaszámláló engedélyezve"
 								},
 								"total": {
 												"days": [
-																"**{days} day**",
-																"**{days} days**"
+																"**{days} nap**",
+																"**{days} nap**"
 												],
 												"description": [
-																"There is {days}, {hours}, {minutes}, and {seconds} left until Christmas!",
-																"There are {days}, {hours}, {minutes}, and {seconds} left until Christmas!"
+																"Már csak {days}, {hours}, {minutes} és {seconds} van hátra Karácsonyig!",
+																"Már csak {days}, {hours}, {minutes} és {seconds} van hátra Karácsonyig!"
 												],
 												"hours": [
-																"**{hours} hour**",
-																"**{hours} hours**"
+																"**{hours} óra**",
+																"**{hours} óra**"
 												],
 												"minutes": [
-																"**{minutes} minute**",
-																"**{minutes} minutes**"
+																"**{minutes} perc**",
+																"**{minutes} perc**"
 												],
 												"seconds": [
-																"**{seconds} second**",
-																"**{seconds} seconds**"
+																"**{seconds} másodperc**",
+																"**{seconds} másodperc**"
 												],
-												"title": "{days}, {hours}, {minutes}, {seconds} left"
+												"title": "{days}, {hours}, {minutes}, {seconds} van hátra"
 								},
 								"user": {
 												"reset": {
-																"title": "✅ User settings reset"
+																"title": "✅ Felhasználói beállítások visszaállítva"
 												},
 												"set": {
-																"title": "✅ User settings updated"
+																"title": "✅ Felhasználói beállítások frissítve"
 												},
 												"view": {
-																"title": "User settings"
+																"title": "Felhasználói beállítások"
 												}
 								},
 								"weekday": {
-												"description": "Christmas Day is on a **{day}** in {year}.",
-												"title": "Christmas is on…"
+												"description": "Karácsony napja {year}-ban {day}. napra esik.",
+												"title": "Karácsony ekkor van…"
 								},
 								"weeks": {
 												"description": [
-																"There is **{weeks}** week left until Christmas!",
-																"There are **{weeks}** weeks left until Christmas!"
+																"**{weeks}** hét van hátra karácsonyig/!",
+																"**{weeks}** hét van hátra karácsonyig!"
 												],
 												"title": [
-																"{weeks} week left",
-																"{weeks} weeks left"
+																"**{weeks}** hét van hátra",
+																"**{weeks}** hét van hátra"
 												]
 								}
 				},
 				"countdown": {
-								"christmas_day": "🎉 It's Christmas Day!",
-								"christmas_eve": "🎅 It's Christmas Eve!",
+								"christmas_day": "🎉 Karácsony Napja van!!",
+								"christmas_eve": "🎅 Szenteste van!",
 								"disable": {
-												"description": "**Server administrators: use {toggle} to disable the countdown (and {server} to enable/disable the countdown automatically next time).**\n[Thank you for using this bot]({review}) and enjoy your Christmas! 🙂",
-												"title": "🎄 Merry Christmas"
+												"description": "**Szerveradminisztrátorok: a visszaszámlálás kikapcsolásához használjátok a(z) {toggle} parancsot (a visszaszámlálás automatikus be és kikapcsolásához legközelebb a(z) {server} paranccsal)**.\n[Köszönjük, hogy ezt a botot használjátok]({review}), és kellemes Karácsonyt! 🙂🎄",
+												"title": "🎄 Boldog karácsonyt"
 								},
-								"live": "View the live countdown at [{pretty}]({url}).",
-								"merry_christmas": "🎄 Merry Christmas!",
-								"server_timezone": "Server timezone: {timezone}",
-								"user_timezone": "User timezone: {timezone}"
+								"live": "Tekintsd meg az élő visszaszámlálót itt: [{pretty}]({url}).",
+								"merry_christmas": "🎄 Boldog Karácsonyt!",
+								"server_timezone": "Szerver időzóna: {timezone}",
+								"user_timezone": "Felhasználó időzóna: {timezone}"
 				},
-				"disabled": "disabled",
+				"disabled": "Letiltva",
 				"modals": {
 								"add_joke": {
 												"answer": {
-																"label": "Answer",
-																"placeholder": "Santa Paws!"
+																"label": "Válasz",
+																"placeholder": "Mancsos Mikulás!"
 												},
 												"question": {
-																"label": "Question",
-																"placeholder": "Who delivers presents to cats?"
+																"label": "Kérdés",
+																"placeholder": "Ki viszi az ajándékot a macskáknak?"
 												},
-												"title": "Add a Christmas joke"
+												"title": "Adj hozzá egy Karácsonyi viccet"
 								},
 								"suggest": {
 												"suggestion": {
-																"label": "Suggestion for Christmas Countdown",
-																"placeholder": "A suggestion for the Christmas Countdown bot, preferably in English."
+																"label": "Javaslat a Karácsonyi Visszaszámlálóhoz",
+																"placeholder": "Javaslat a Christmas Countdown bothoz, lehetőleg Angolul."
 												},
-												"title": "Suggestion"
+												"title": "Javaslat"
 								}
 				},
 				"santa_tracker": {
-								"description": "Santa is currently delivering presents over **[{city}, {region}]({map})**.",
-								"ended": "Santa has finished delivering presents and is back in **{city}, {region}** for a rest.\n\n[Please vote for the bot]({vote}) if you enjoyed this feature.",
-								"starting": "Santa is departing **{city}, {region}** to start delivering presents.",
-								"title": "Santa Tracker"
+								"description": "A Mikulás jelenleg **[{city}, {region}]({map})** felett osztja az ajándékokat.",
+								"ended": "A Mikulás befejezte az ajándékok kihordását, és visszatért **{city}, {region}** térségébe pihenni.\n\nHa tetszett ez a funkció, [szavazz a botra]({vote}).",
+								"starting": "A Mikulás elindul **{city}, {region}** térségéből, hogy megkezdje az ajándékok kihordását.",
+								"title": "Mikulás Követő"
 				},
 				"widget": {
-								"christmas_day": "🎄 Merry Christmas!",
+								"christmas_day": "🎄 Boldog Karácsonyt!",
 								"christmas_eve": [
-												"🎅 {hours} hour left",
-												"🎅 {hours} hours left"
+												"🎅 {hours} óra van hátra",
+												"🎅 {hours} óra van hátra"
 								],
-								"normal": "🎅 {sleeps} sleeps left"
+								"normal": "🎅 {sleeps} alvás van hátra"
 				}
 }
